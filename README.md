@@ -1,6 +1,6 @@
 # C64 CTF
 
-Three capture-the-flag challenges for the Commodore 64. Each one is a 1541 disk image (`.d64`)
+Four capture-the-flag challenges for the Commodore 64. Each one is a 1541 disk image (`.d64`)
 that you run in an emulator.
 
 | # | Challenge | Category | Difficulty |
@@ -8,6 +8,7 @@ that you run in an emulator.
 | 01 | [PEEK & POKE](01-peek-and-poke/) | Reversing | Easy-Medium |
 | 02 | [SYSOP](02-sysop/) | Forensics | Medium-Hard |
 | 03 | [BACKROOM](03-backroom/) | Pwn | Medium |
+| 04 | [BORDERLINE](04-borderline/) | Graphics | Easy-Medium |
 
 ## Getting started
 1. Install [VICE](https://vice-emu.sourceforge.io/), the standard C64 emulator. Use `x64sc`.
