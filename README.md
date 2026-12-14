@@ -1,7 +1,7 @@
 # C64 CTF
 
-Four capture-the-flag challenges for the Commodore 64. Each one is a 1541 disk image (`.d64`)
-that you run in an emulator.
+Five capture-the-flag challenges for the Commodore 64. Each one is a 1541 disk image (`.d64`)
+or a cassette tape image (`.tap`) that you run in an emulator.
 
 | # | Challenge | Category | Difficulty |
 |---|---|---|---|
@@ -9,6 +9,7 @@ that you run in an emulator.
 | 02 | [SYSOP](02-sysop/) | Forensics | Medium-Hard |
 | 03 | [BACKROOM](03-backroom/) | Pwn | Medium |
 | 04 | [BORDERLINE](04-borderline/) | Graphics | Easy-Medium |
+| 05 | [DATASETTE](05-datasette/) | Signals | Medium |
 
 ## Getting started
 1. Install [VICE](https://vice-emu.sourceforge.io/), the standard C64 emulator. Use `x64sc`.
@@ -19,6 +20,7 @@ that you run in an emulator.
        RUN
 
    `LOAD"$",8` then `LIST` shows what's on a disk.
+4. Tapes: `x64sc datasette.tap` loads and runs the tape for you. Each challenge's README says how to run it.
 
 ## Tips
 - **Type with Caps Lock off.** The C64 shows letters in capitals anyway. Shift+letter types a
