@@ -3,6 +3,9 @@
 Ten capture-the-flag challenges for the Commodore 64. Each one is a 1541 disk image (`.d64`)
 or a cassette tape image (`.tap`) that you run in an emulator.
 
+> 📰 Featured in the [PWN | Hacker Community newsletter](https://pwnhackers.substack.com/p/top-stories-ai-hacks-hit-nasa-sony)
+> (December 15, 2026) under Member projects.
+
 | # | Challenge | Category | Difficulty |
 |---|---|---|---|
 | 01 | [PEEK & POKE](01-peek-and-poke/) | Reversing | Easy-Medium |
